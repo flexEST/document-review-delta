@@ -1,0 +1,23 @@
+{
+  "baseline": [
+    {"id":"handling","rev":"v1","inherits":["handoff"]},
+    {"id":"handoff","rev":"v4","inherits":["storage"]},
+    {"id":"storage","rev":"v1","inherits":[]},
+    {"id":"index","rev":"v1","inherits":[]},
+    {"id":"obsolete","rev":"v1","inherits":[]}
+  ],
+  "candidate": [
+    {"id":"index","rev":"v1","inherits":[]},
+    {"id":"storage","rev":"v2","inherits":[]},
+    {"id":"handoff","rev":"v4","inherits":["storage"]},
+    {"id":"handling","rev":"v1","inherits":["handoff"]},
+    {"id":"appendix","rev":"v1","inherits":[]}
+  ],
+  "approvals": [
+    {"id":"handling","rev":"v1"},
+    {"id":"handoff","rev":"v4"},
+    {"id":"storage","rev":"v1"},
+    {"id":"index","rev":"v1"},
+    {"id":"obsolete","rev":"v1"}
+  ]
+}
